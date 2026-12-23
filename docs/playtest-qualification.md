@@ -1,4 +1,4 @@
-# Better Create Train Fuel — playtest qualification (source inventory)
+# Create: Speed-Based Train Fuel Use — playtest qualification (source inventory)
 
 **Status: authored, not executed or qualified.** This describes the checked-out source, not proof that any staged build-69 jar contains it. Compare source revision and runtime-jar hash with the selected pack candidate before attributing results to a shipped binary. No test, build, runtime, or pack verification was executed for this authoring pass.
 

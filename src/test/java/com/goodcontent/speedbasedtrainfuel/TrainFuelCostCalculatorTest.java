@@ -1,4 +1,4 @@
-package com.bettercontent.bettercreatetrainfuel;
+package com.goodcontent.speedbasedtrainfuel;
 
 import org.junit.jupiter.api.Test;
 

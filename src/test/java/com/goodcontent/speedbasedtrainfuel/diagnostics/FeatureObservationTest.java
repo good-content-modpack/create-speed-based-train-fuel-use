@@ -1,4 +1,4 @@
-package com.bettercontent.bettercreatetrainfuel.diagnostics;
+package com.goodcontent.speedbasedtrainfuel.diagnostics;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;

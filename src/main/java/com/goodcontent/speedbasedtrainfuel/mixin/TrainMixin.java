@@ -1,14 +1,14 @@
-package com.bettercontent.bettercreatetrainfuel.mixin;
+package com.goodcontent.speedbasedtrainfuel.mixin;
 
 import com.simibubi.create.content.contraptions.minecart.TrainCargoManager;
 import com.simibubi.create.content.trains.entity.Carriage;
 import com.simibubi.create.content.trains.entity.Train;
 import com.simibubi.create.content.trains.graph.DimensionPalette;
-import com.bettercontent.bettercreatetrainfuel.diagnostics.PlaytestDiagnostics;
-import com.bettercontent.bettercreatetrainfuel.diagnostics.PlaytestLog;
-import com.bettercontent.bettercreatetrainfuel.TrainFuelCostCalculator;
-import com.bettercontent.bettercreatetrainfuel.command.TrainFuelScalingCommands;
-import com.bettercontent.bettercreatetrainfuel.config.TrainFuelScalingConfig;
+import com.goodcontent.speedbasedtrainfuel.diagnostics.PlaytestDiagnostics;
+import com.goodcontent.speedbasedtrainfuel.diagnostics.PlaytestLog;
+import com.goodcontent.speedbasedtrainfuel.TrainFuelCostCalculator;
+import com.goodcontent.speedbasedtrainfuel.command.TrainFuelScalingCommands;
+import com.goodcontent.speedbasedtrainfuel.config.TrainFuelScalingConfig;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.common.ForgeHooks;
@@ -79,7 +79,7 @@ public abstract class TrainMixin {
             if (createTrainFuelScaling$server != null && train.owner != null && speedBps > normalMax
                     && result.consumedFuelTicks() > baselineConsumed) {
                 net.minecraftforge.common.MinecraftForge.EVENT_BUS.post(
-                    new com.bettercontent.bettercreatetrainfuel.api.TrainFuelConsumedEvent(createTrainFuelScaling$server,
+                    new com.goodcontent.speedbasedtrainfuel.api.TrainFuelConsumedEvent(createTrainFuelScaling$server,
                         train.owner, train.id, result.consumedFuelTicks(), baselineConsumed, speedBps));
             }
             createTrainFuelScaling$debug(train, speedBps, normalMax, cost);
@@ -139,7 +139,7 @@ public abstract class TrainMixin {
                 if (PlaytestDiagnostics.LOG.enabled("fuel")) {
                     playtestNoFuel = false;
                     final ItemStack returned = remainder;
-                    PlaytestDiagnostics.LOG.event("fuel", "train.refuel", "server", "applied", "item_extracted", () -> com.bettercontent.bettercreatetrainfuel.diagnostics.FeatureObservation.fields(
+                    PlaytestDiagnostics.LOG.event("fuel", "train.refuel", "server", "applied", "item_extracted", () -> com.goodcontent.speedbasedtrainfuel.diagnostics.FeatureObservation.fields(
                         train.id, i, iterateFromBack, addedTicks, train.fuelTicks, returned.getCount()));
                 }
                 return;

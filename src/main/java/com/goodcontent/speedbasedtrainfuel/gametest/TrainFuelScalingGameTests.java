@@ -1,9 +1,9 @@
-package com.bettercontent.bettercreatetrainfuel.gametest;
+package com.goodcontent.speedbasedtrainfuel.gametest;
 
 import com.simibubi.create.content.trains.entity.Train;
-import com.bettercontent.bettercreatetrainfuel.CreateTrainFuelScaling;
-import com.bettercontent.bettercreatetrainfuel.TrainFuelCostCalculator;
-import com.bettercontent.bettercreatetrainfuel.config.TrainFuelScalingConfig;
+import com.goodcontent.speedbasedtrainfuel.CreateTrainFuelScaling;
+import com.goodcontent.speedbasedtrainfuel.TrainFuelCostCalculator;
+import com.goodcontent.speedbasedtrainfuel.config.TrainFuelScalingConfig;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.world.item.ItemStack;

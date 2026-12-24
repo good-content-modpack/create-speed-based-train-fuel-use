@@ -1,4 +1,4 @@
-package com.bettercontent.bettercreatetrainfuel.diagnostics;
+package com.goodcontent.speedbasedtrainfuel.diagnostics;
 
 import org.junit.jupiter.api.Test;
 import java.util.ArrayList;

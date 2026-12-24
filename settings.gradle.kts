@@ -17,4 +17,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "better-create-train-fuel"
+rootProject.name = "create-speed-based-train-fuel-use"

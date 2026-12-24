@@ -1,4 +1,4 @@
-package com.bettercontent.bettercreatetrainfuel.diagnostics;
+package com.goodcontent.speedbasedtrainfuel.diagnostics;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

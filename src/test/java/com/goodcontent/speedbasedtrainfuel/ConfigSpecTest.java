@@ -1,6 +1,6 @@
-package com.bettercontent.bettercreatetrainfuel;
+package com.goodcontent.speedbasedtrainfuel;
 
-import com.bettercontent.bettercreatetrainfuel.config.TrainFuelScalingConfig;
+import com.goodcontent.speedbasedtrainfuel.config.TrainFuelScalingConfig;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;

@@ -1,4 +1,4 @@
-package com.bettercontent.bettercreatetrainfuel;
+package com.goodcontent.speedbasedtrainfuel;
 
 public final class TrainFuelCostCalculator {
     private TrainFuelCostCalculator() {

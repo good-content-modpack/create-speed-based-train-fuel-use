@@ -1,4 +1,4 @@
-package com.bettercontent.bettercreatetrainfuel.diagnostics;
+package com.goodcontent.speedbasedtrainfuel.diagnostics;
 
 /** Pure projection of values already observed by the owning native decision. */
 public final class FeatureObservation {

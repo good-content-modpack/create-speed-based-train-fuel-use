@@ -1,4 +1,4 @@
-package com.bettercontent.bettercreatetrainfuel.diagnostics;
+package com.goodcontent.speedbasedtrainfuel.diagnostics;
 
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.server.ServerStoppedEvent;
@@ -8,9 +8,9 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 
 /** Native lifecycle adapter only; all rate/focus/encoding policy is the reviewed PlaytestLog. */
-@Mod.EventBusSubscriber(modid = "better_create_train_fuel")
+@Mod.EventBusSubscriber(modid = "speed_based_train_fuel")
 public final class PlaytestDiagnostics {
-    public static final PlaytestLog LOG = new PlaytestLog("better_create_train_fuel");
+    public static final PlaytestLog LOG = new PlaytestLog("speed_based_train_fuel");
     private PlaytestDiagnostics() {}
     @SubscribeEvent public static void tick(TickEvent.ServerTickEvent event) {
         if (event.phase != TickEvent.Phase.END) return;
@@ -21,15 +21,15 @@ public final class PlaytestDiagnostics {
         
         LOG.reset("server");
     }
-    @Mod.EventBusSubscriber(modid = "better_create_train_fuel", bus = Mod.EventBusSubscriber.Bus.MOD)
+    @Mod.EventBusSubscriber(modid = "speed_based_train_fuel", bus = Mod.EventBusSubscriber.Bus.MOD)
     public static final class Startup {
         private Startup() {}
         @SubscribeEvent public static void setup(FMLCommonSetupEvent event) {
             var mods = ModList.get();
-            String version = mods.getModContainerById("better_create_train_fuel").map(c -> c.getModInfo().getVersion().toString()).orElse("UNKNOWN");
-            var own = mods.getModFileById("better_create_train_fuel");
+            String version = mods.getModContainerById("speed_based_train_fuel").map(c -> c.getModInfo().getVersion().toString()).orElse("UNKNOWN");
+            var own = mods.getModFileById("speed_based_train_fuel");
             String source = own == null ? "UNKNOWN" : LOG.sourceIdentity(own.getFile().findResource("META-INF", "better-content-source.properties"));
-            LOG.status("common", version, source, () -> PlaytestLog.fields("enabled", com.bettercontent.bettercreatetrainfuel.config.TrainFuelScalingConfig.ENABLED.get(), "create_loaded", mods.isLoaded("create")));
+            LOG.status("common", version, source, () -> PlaytestLog.fields("enabled", com.goodcontent.speedbasedtrainfuel.config.TrainFuelScalingConfig.ENABLED.get(), "create_loaded", mods.isLoaded("create")));
         }
     }
 }
